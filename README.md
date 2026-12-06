@@ -1,0 +1,2 @@
+# -dkcar.Lua
+İdk
